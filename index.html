@@ -1,0 +1,185 @@
+﻿<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>טמפלט אתר אינסטלטור</title>
+  <meta name="description" content="טמפלט מודרני וריספונסיבי לאתר אינסטלטור בעברית" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="siteShell">
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="#top" class="logo-wrap" aria-label="חזרה לראש העמוד">
+        <div class="logo-mark"><i class="fa-solid fa-wrench"></i></div>
+        <div>
+          <div id="businessName"></div>
+          <small id="shortTagline"></small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks"></nav>
+
+      <div class="header-ctas">
+        <button class="hamburger" id="menuToggle" aria-label="פתח תפריט">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1 id="heroTitle"></h1>
+        <p id="heroText"></p>
+        <ul class="hero-list" id="heroBullets"></ul>
+        <div class="hero-cta">
+          <a class="btn btn-whatsapp" id="whatsappBtnHero" href="#" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i>
+            שלחו וואטסאפ
+          </a>
+          <a class="btn btn-secondary" href="#contact">לתיאום מהיר</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <article><i class="fa-regular fa-clock"></i><span>זמינות מהירה 24/7</span></article>
+      <article><i class="fa-solid fa-shield-heart"></i><span>אחריות על כל עבודה</span></article>
+      <article><i class="fa-solid fa-tags"></i><span>מחיר ברור מראש</span></article>
+      <a class="btn btn-whatsapp" id="whatsappBtnTrust" href="#" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i>
+        בקשת הצעה בוואטסאפ
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">תחומי התמחות</h2>
+      <p class="section-subtitle">שירותי אינסטלציה מקצועיים לבית ולעסק, עם דגש על פתרון יסודי ושירות מהיר.</p>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <section class="section steps" id="steps">
+    <div class="container">
+      <h2 class="section-title on-dark">איך זה עובד</h2>
+      <p class="section-subtitle on-dark-sub">שלושה צעדים פשוטים ואתם מסודרים.</p>
+      <div class="steps-grid" id="stepsGrid"></div>
+      <div class="center-cta">
+        <a class="btn btn-whatsapp" id="whatsappBtnSteps" href="#" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          דברו איתי עכשיו
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section-title">מה הלקוחות אומרים</h2>
+      <p class="section-subtitle">גלילה ימינה/שמאלה עם האצבע לצפייה בכל ההמלצות.</p>
+
+      <div class="reviews-scroller" id="reviewsScroller" aria-label="המלצות לקוחות"></div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div>
+        <h2 id="aboutTitle"></h2>
+        <p id="aboutText" class="about-intro"></p>
+        <div class="about-block">
+          <h3 id="whyTitle"></h3>
+          <ul class="about-list" id="whyList"></ul>
+        </div>
+      </div>
+      <div>
+        <div class="contact-box on-dark-box">
+          <h3>צריכים אינסטלטור עכשיו?</h3>
+          <p>זמינות גבוהה לקריאות חירום ועבודות מתוכננות.</p>
+          <div class="about-cta-wrap">
+            <a class="btn btn-whatsapp" id="whatsappBtnAbout" href="#" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i>
+              לשליחת וואטסאפ
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2 class="section-title">תמונות מהשטח</h2>
+      <p class="section-subtitle">תמונות להמחשה בלבד. ניתן להחליף לקבצים אמיתיים של הלקוח.</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <div class="center-cta">
+        <a class="btn btn-whatsapp" id="whatsappBtnGallery" href="#" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          קבלו הצעת מחיר
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">צור קשר</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3 id="contactTitle"></h3>
+          <a class="contact-item" id="phoneRow" href="#"></a>
+          <a class="contact-item" id="whatsappRow" href="#" target="_blank" rel="noopener"></a>
+        </div>
+        <div class="contact-box">
+          <h3 id="businessInfoTitle"></h3>
+          <div class="contact-item"><span>אזור שירות</span><span id="serviceArea"></span></div>
+          <div class="contact-item"><span>זמינות</span><span>24/7</span></div>
+          <div class="contact-item"><span>שם העסק</span><span id="businessInfoName"></span></div>
+        </div>
+      </div>
+      <div class="footer" id="footerText"></div>
+    </div>
+  </section>
+  </div>
+
+  <a class="floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="פתח וואטסאפ">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <button class="floating-accessibility" id="accessibilityToggle" aria-label="אפשרויות נגישות" title="נגישות">
+    <i class="fa-solid fa-wheelchair-move"></i>
+  </button>
+
+  <aside class="accessibility-panel" id="accessibilityPanel" aria-hidden="true">
+    <h3>נגישות</h3>
+    <button type="button" data-action="inc-font">הגדלת טקסט</button>
+    <button type="button" data-action="dec-font">הקטנת טקסט</button>
+    <button type="button" data-action="high-contrast">ניגודיות גבוהה</button>
+    <button type="button" data-action="grayscale">גווני אפור</button>
+    <button type="button" data-action="underline-links">הדגשת קישורים</button>
+    <button type="button" data-action="readable-font">פונט קריא</button>
+    <button type="button" data-action="reset">איפוס</button>
+  </aside>
+
+  <div class="lightbox" id="lightbox">
+    <button id="lightboxClose" aria-label="סגור"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImage" alt="תמונה מוגדלת" />
+  </div>
+
+  <script src="./site-config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
